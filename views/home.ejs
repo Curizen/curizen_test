@@ -1,0 +1,122 @@
+<%- include('layouts/main', { 
+    title: title, 
+    description: description, 
+    body: `
+    <section class="relative bg-white overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-[#f3f9ff] -z-10 rounded-bl-[100px]"></div>
+        
+        <div class="container mx-auto px-6 pt-32 pb-20 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 z-10 text-left">
+                <div class="relative inline-block mb-4">
+                    <span class="text-blue-500 font-bold uppercase tracking-widest text-xs">Curizen Agentic AI</span>
+                    <svg class="absolute -right-8 -top-4 w-12 h-12 text-red-400 opacity-50" viewBox="0 0 100 100" fill="none" stroke="currentColor">
+                        <path d="M10 50 Q 50 10 90 50" stroke-width="2" fill="transparent" />
+                    </svg>
+                </div>
+                <h1 class="text-6xl font-bold text-[#1a2b4b] leading-tight mb-6">
+                    Get your <br/> <span class="text-blue-600 italic">business transformation</span> <br/> best plan.
+                </h1>
+                <p class="text-gray-500 max-w-md mb-8 leading-relaxed">
+                    Curizen builds autonomous expert agents—self-organizing, self-improving with every interaction. Delivering the dream of perfect service.
+                </p>
+                <button class="px-8 py-4 bg-[#00d1ff] text-white font-bold rounded-lg hover:bg-blue-600 transition shadow-lg shadow-cyan-200 uppercase text-sm">
+                    Let's Get Started
+                </button>
+            </div>
+
+            <div class="md:w-1/2 mt-12 md:mt-0 relative">
+                <div class="relative z-10 rounded-full overflow-hidden border-8 border-white shadow-2xl">
+                    <img src="/images/hero-family.jpg" alt="Curizen AI" class="w-full h-auto">
+                </div>
+                <div class="absolute top-10 left-0 bg-white p-3 rounded-full shadow-xl animate-bounce">🛡️</div>
+                <div class="absolute bottom-20 left-4 bg-white p-3 rounded-full shadow-xl animate-pulse delay-75">🤖</div>
+                <div class="absolute top-1/2 -left-10 bg-white p-3 rounded-full shadow-xl">🚀</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mx-auto px-6 -mt-10 relative z-20">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white p-8 rounded-xl shadow-xl flex items-start gap-4 border-l-4 border-cyan-400">
+                <div class="p-3 bg-cyan-50 rounded-lg text-cyan-600 text-2xl font-bold">01</div>
+                <div>
+                    <h3 class="font-bold text-[#1a2b4b] mb-2">Safe your money</h3>
+                    <p class="text-xs text-gray-400">Optimizing operational effectiveness and supply chain efficiency.</p>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-xl flex items-start gap-4 border-l-4 border-blue-600">
+                <div class="p-3 bg-blue-50 rounded-lg text-blue-600 text-2xl font-bold">02</div>
+                <div>
+                    <h3 class="font-bold text-[#1a2b4b] mb-2">Get a free quote</h3>
+                    <p class="text-xs text-gray-400">Our AI agents handle tasks and free up human talent.</p>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-xl flex items-start gap-4 border-l-4 border-indigo-900">
+                <div class="p-3 bg-indigo-50 rounded-lg text-indigo-900 text-2xl font-bold">03</div>
+                <div>
+                    <h3 class="font-bold text-[#1a2b4b] mb-2">Fast & reliable</h3>
+                    <p class="text-xs text-gray-400">Self-organizing, self-improving with every interaction.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="who-we-are" class="container mx-auto px-6 py-32">
+        <div class="flex flex-col md:flex-row items-center gap-16">
+            <div class="md:w-1/2 relative">
+                <div class="w-4/5 rounded-3xl overflow-hidden shadow-2xl">
+                    <img src="/images/about-1.jpg" alt="Agentic AI">
+                </div>
+                <div class="absolute -bottom-10 -right-4 w-1/2 rounded-full border-8 border-white shadow-2xl overflow-hidden">
+                    <img src="/images/about-2.jpg" alt="Curizen Solutions">
+                </div>
+                <div class="absolute bottom-0 left-0 bg-white p-6 rounded-2xl shadow-xl border border-gray-100">
+                    <p class="text-4xl font-black text-cyan-500">30+</p>
+                    <p class="text-xs font-bold text-gray-400">Years of Combined Experience</p>
+                </div>
+            </div>
+
+            <div class="md:w-1/2">
+                <span class="text-blue-500 font-bold uppercase tracking-widest text-xs flex items-center gap-2">
+                    <span class="w-8 h-px bg-blue-500"></span> About Company
+                </span>
+                <h2 class="text-4xl font-bold text-[#1a2b4b] mt-4 mb-6 leading-tight">
+                    Providing the best AI <br/> transformation to customers
+                </h2>
+                <p class="text-gray-500 mb-8">
+                    Curizen recognizes that true AI transformation begins with people and processes, laying the foundation before introducing technology.
+                </p>
+                
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                    <li class="flex items-center gap-2 text-sm font-bold text-[#1a2b4b]">
+                        <span class="text-cyan-500">✔</span> Predictive data analytics
+                    </li>
+                    <li class="flex items-center gap-2 text-sm font-bold text-[#1a2b4b]">
+                        <span class="text-cyan-500">✔</span> Agentic AI Ecosystem
+                    </li>
+                    <li class="flex items-center gap-2 text-sm font-bold text-[#1a2b4b]">
+                        <span class="text-cyan-500">✔</span> Machine learning
+                    </li>
+                    <li class="flex items-center gap-2 text-sm font-bold text-[#1a2b4b]">
+                        <span class="text-cyan-500">✔</span> Prompt engineering
+                    </li>
+                </ul>
+
+                <button class="px-8 py-4 bg-[#1a2b4b] text-white font-bold rounded-lg hover:bg-blue-600 transition shadow-lg shadow-blue-200 uppercase text-sm">
+                    Discover More
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="solutions" class="bg-gray-50 py-20">
+        <div class="container mx-auto px-6 text-center mb-16">
+            <span class="text-blue-500 font-bold uppercase tracking-widest text-xs flex items-center justify-center gap-2">
+                <span class="w-8 h-px bg-blue-500"></span> What we're offering
+            </span>
+            <h2 class="text-4xl font-bold text-[#1a2b4b] mt-4">
+                We're giving all the AI <br/> services to you
+            </h2>
+        </div>
+    </section>
+` }) %>

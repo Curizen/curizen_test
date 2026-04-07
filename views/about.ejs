@@ -1,0 +1,25 @@
+<%- include('layouts/main', { 
+    title: title, 
+    description: description, 
+    body: `
+    <section class="container mx-auto px-6 py-20">
+        <div class="max-w-4xl">
+            <span class="text-blue-600 font-bold tracking-widest uppercase text-sm">Who We Are</span>
+            <h1 class="text-5xl font-black text-gray-900 mt-4 mb-8">Crafting Digital Excellence</h1>
+            <p class="text-xl text-gray-600 leading-relaxed mb-6">
+                We are a team of dedicated developers and designers focused on building scalable, 
+                high-performance web applications that drive growth.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+                <div class="p-6 bg-white rounded-2xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-xl mb-2">Our Mission</h3>
+                    <p class="text-gray-500">To empower businesses through cutting-edge technology and intuitive design.</p>
+                </div>
+                <div class="p-6 bg-white rounded-2xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-xl mb-2">Our Vision</h3>
+                    <p class="text-gray-500">Setting the standard for modern UI/UX and robust back-end architectures.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+` }) %>

@@ -1,0 +1,34 @@
+<%- include('layouts/main', { 
+    title: title, 
+    description: description, 
+    body: `
+    <section class="container mx-auto px-6 py-20">
+        <div class="text-center mb-16">
+            <h1 class="text-5xl font-black text-gray-900 mb-4">Our Services</h1>
+            <p class="text-gray-600 max-w-2xl mx-auto text-lg">Specialized solutions for modern digital problems.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="p-8 bg-white rounded-3xl shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
+                <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition-colors">
+                    <svg class="w-8 h-8 text-blue-600 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Web Development</h3>
+                <p class="text-gray-500">Full-stack applications built with Node.js, Express, and high-end database schemas.</p>
+            </div>
+            <div class="p-8 bg-white rounded-3xl shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
+                <div class="w-14 h-14 bg-purple-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-purple-600 transition-colors">
+                    <svg class="w-8 h-8 text-purple-600 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"></path></svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">UI/UX Design</h3>
+                <p class="text-gray-500">Elite aesthetics including Glassmorphism and Dark Mode interfaces using Tailwind CSS.</p>
+            </div>
+            <div class="p-8 bg-white rounded-3xl shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
+                <div class="w-14 h-14 bg-green-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-green-600 transition-colors">
+                    <svg class="w-8 h-8 text-green-600 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Agentic AI</h3>
+                <p class="text-gray-500">Integrating AI ecosystems and bulk data enrichment engines for B2B SaaS solutions.</p>
+            </div>
+        </div>
+    </section>
+` }) %>
